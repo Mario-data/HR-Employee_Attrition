@@ -50,5 +50,7 @@ The project explores workforce characteristics and employee attrition, combining
 ## Repository files
 
 . `WA_Fn-UseC_-HR-Employee-Attrition.csv`: original dataset
+
 . `Employee-Attrition_dashboard.pbix`: interactive dashboard developed
+
 . `INFORME TÉCNICO.pdf`: technical report, spanish-redacted
